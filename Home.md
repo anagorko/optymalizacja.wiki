@@ -43,7 +43,7 @@ for v in V:
 
 # Dane problemu
 
-W = [ (0.0, 0.0), (0.0, 1.0), (3.0, 2.0), (3.0, 0.0) ]
+W = [ (0.0, 0.2), (0.0, 1.0), (3.0, 2.0), (3.0, 0.0) ]
 
 # Rozwiązanie problemu
 
@@ -54,6 +54,7 @@ x, y, r = var['x'], var['y'], var['r']
 
 p.set_objective(r)
 
+# A, B - punkty leżące na brzegu półpłaszczyzny; P - punkt leżący wewnątrz
 def add_halfplane_constraint(A, B, P):
     dx = A[0] - B[0]
     dy = A[1] - B[1]
@@ -77,7 +78,9 @@ print 'x=', p.get_values(x), ' y=', p.get_values(y), ' r=', p.get_values(r)
 
 # Wizualizacja
 
+W.append(W[0])
 circle((p.get_values(x), p.get_values(y)), p.get_values(r)) + list_plot(W, plotjoined=True)
+
 ```
 
 ## Zadania
