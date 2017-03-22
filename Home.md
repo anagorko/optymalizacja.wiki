@@ -36,3 +36,11 @@ for v in V:
 
 * [Struktury danych w pythonie](https://docs.python.org/2/tutorial/datastructures.html)
 * [2D plotting in Sage](http://doc.sagemath.org/html/en/reference/plotting/sage/plot/plot.html)
+
+## Zadania
+
+Zaimplementuj analogiczne rozwiązania w Sage:
+
+* problemu separacji punktów na płaszczyźnie (dodatkową wartością jest napisanie kodu tworzącego ilustrację rozwiązania)
+* problemu znalezienia największego koła wpisanego w wielokąt (dodatkową wartością jest napisanie kodu tworzącego ilustrację rozwiązania)
+* zadania domowego - [http://duch.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab3)
