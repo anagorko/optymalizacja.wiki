@@ -36,11 +36,53 @@ for v in V:
 
 * [Struktury danych w pythonie](https://docs.python.org/2/tutorial/datastructures.html)
 * [2D plotting in Sage](http://doc.sagemath.org/html/en/reference/plotting/sage/plot/plot.html)
+* Największe koło wpisane
+
+```python
+# Maksymalne koło wpisane
+
+# Dane problemu
+
+W = [ (0.0, 0.0), (0.0, 1.0), (3.0, 2.0), (3.0, 0.0) ]
+
+# Rozwiązanie problemu
+
+p = MixedIntegerLinearProgram()
+var = p.new_variable(nonnegative=True) # Zakładamy, że wielokąt jest w pierwszej ćwiartce
+ 
+x, y, r = var['x'], var['y'], var['r']
+
+p.set_objective(r)
+
+def add_halfplane_constraint(A, B, P):
+    dx = A[0] - B[0]
+    dy = A[1] - B[1]
+    c = dy * A[0] - dx * A[1]
+    
+    if -dy * P[0] + dx * P[1] + c < 0:
+        dx, dy, c = -dx, -dy, -c
+    
+    p.add_constraint((-dy * x + dx * y + c) / sqrt(dy*dy + dx*dx) >= r)
+
+for i in range(len(W) - 2):
+    add_halfplane_constraint(W[i], W[i+1], W[i+2])
+
+add_halfplane_constraint(W[-2], W[-1], W[0])
+add_halfplane_constraint(W[-1], W[0], W[1])
+
+# Rozwiązanie problemu
+
+print 'Optymalna wartość funkcji celu = ', p.solve()
+print 'x=', p.get_values(x), ' y=', p.get_values(y), ' r=', p.get_values(r)
+
+# Wizualizacja
+
+circle((p.get_values(x), p.get_values(y)), p.get_values(r)) + list_plot(W, plotjoined=True)
+```
 
 ## Zadania
 
 Zaimplementuj analogiczne rozwiązania w Sage:
 
 * problemu separacji punktów na płaszczyźnie (dodatkową wartością jest napisanie kodu tworzącego ilustrację rozwiązania)
-* problemu znalezienia największego koła wpisanego w wielokąt (dodatkową wartością jest napisanie kodu tworzącego ilustrację rozwiązania)
-* zadania domowego - [http://duch.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab3)
+* [maksymalny zbiór niezależny](http://duch.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab3)
