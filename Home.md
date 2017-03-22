@@ -5,7 +5,34 @@
 * [Problem pokrycia wierzchołkowego](http://duch.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab3)
 
 ```python
+# Dane problemu
 
+V = ['A', 'E', 'H', 'K' ]
+
+E = dict()
+E['A'] = [ 'E' ]
+E['E'] = [ 'A', 'H' ]
+E['H'] = [ 'E', 'K' ]
+E['K'] = [ 'K' ]
+
+# Utworzenie problemu
+
+p = MixedIntegerLinearProgram(maximization=False)
+var = p.new_variable(binary=True, nonnegative=True)
+
+p.set_objective(sum(var[v] for v in V))
+
+for v1 in V:
+    for v2 in E[v1]:
+       p.add_constraint(var[v1] + var[v2] >= 1)
+
+# Rozwiązanie problemu
+
+print 'Optymalna wartość funkcji celu = ', p.solve()
+
+for v in V:
+    print v, '=', p.get_values(var[v])
 ```
 
+* [Struktury danych w pythonie](https://docs.python.org/2/tutorial/datastructures.html)
 * [2D plotting in Sage](http://doc.sagemath.org/html/en/reference/plotting/sage/plot/plot.html)
