@@ -13,7 +13,7 @@ E = dict()
 E['A'] = [ 'E' ]
 E['E'] = [ 'A', 'H' ]
 E['H'] = [ 'E', 'K' ]
-E['K'] = [ 'K' ]
+E['K'] = [ 'H' ]
 
 # Utworzenie problemu
 
