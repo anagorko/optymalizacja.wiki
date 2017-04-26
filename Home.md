@@ -1,3 +1,10 @@
+# Laboratorium 26.04.17
+
+* Jeszcze o problemie pomocniczym
+* Problem dualny - przykład
+* Rozwiąż problemy dualne do problemów z zadań 1-3 z [laboratorium nr 6](https://www.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab6). Mając rozwiązania problemów dualnych wyznacz rozwiązania problemów pierwotnych.
+* [Kolejne zadania](https://www.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab7)
+
 # Laboratorium 22.03.17
 
 * [Sage Math Cell](http://sagecell.sagemath.org/), alternatywnie `sage -notebook` w linii komend
