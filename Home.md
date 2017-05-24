@@ -2,11 +2,13 @@
 
 ## Solvery
 
-1. GLPK - [[https://www.gnu.org/software/glpk/]]
+1. GLPK - [[https://www.gnu.org/software/glpk/]] (licencja GPL)
 
 Wywołanie `glpsol --lp problem.lp -o rozwiazanie.txt`
 
-2. Gurobi - [[http://www.gurobi.com/downloads/gurobi-optimizer]]
+2. Gurobi - [[http://www.gurobi.com/downloads/gurobi-optimizer]] (closed source)
+
+Wymaga uzyskania licencji (darmowej do celów edukacyjnych).
 
 ## Format LP
 
