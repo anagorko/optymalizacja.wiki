@@ -1,5 +1,11 @@
 # Mixed Integer Problems 24.05.2017
 
+Dodatkowe terminy konsultacji: 
+
+1. 25.05.2017 (czwartek), 12:15-13:45
+1. 1.06.2017 (czwartek), 12:15-13:45 
+1. 6.06.2017 (wtorek), 11:15-12:45
+
 ## Solvery
 
 1. GLPK - [[https://www.gnu.org/software/glpk/]] (licencja GPL)
