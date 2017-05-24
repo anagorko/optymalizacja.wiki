@@ -96,13 +96,13 @@ wants to build the minimum number of fire stations and ensure that at least one 
 
 ```
  From To
- 1 2 3 4 5 6
- 1 0 10 20 30 30 20
- 2 10 0 25 35 20 10
- 3 20 25 0 15 30 20
- 4 30 35 15 0 15 25
- 5 20 20 30 15 0 14
- 6 20 10 20 25 14 0
+   1  2  3  4  5  6
+ 1 0  10 20 30 30 20
+ 2 10 0  25 35 20 10
+ 3 20 25 0  15 30 20
+ 4 30 35 15 0  15 25
+ 5 20 20 30 15 0  14
+ 6 20 10 20 25 14 0 
 ```
 
 ## Schmurf game
@@ -115,11 +115,11 @@ characteristics are given in the table below.
 
 ```
 Type Strength Stamina Price
-1 1 10 3
-2 3 7 3
-3 7 7 6
-4 8 7 7
-5 10 7 9
+1    1        10      3
+2    3        7       3
+3    7        7       6
+4    8        7       7
+5    10       7       9
 ```
 
 Formulate as a linear (mixed-)integer optimisation program the following
