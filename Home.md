@@ -1,6 +1,6 @@
 # Mixed Integer Problems 24.05.2017
 
-Dodatkowe terminy konsultacji: 
+Dodatkowe terminy konsultacji (pokój 5460): 
 
 1. 25.05.2017 (czwartek), 12:15-13:45
 1. 1.06.2017 (czwartek), 12:15-13:45 
