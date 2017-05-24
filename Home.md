@@ -87,12 +87,6 @@ problems:
 total strength (considering that it is maybe not possible to have a stamina
 exactly equal to twice the total strength) and a strength of at least 200.
 
-3. A team will play against opponents lying is seven different rooms. The
-team must be split in seven smaller teams with a winning probability in
-each room given by a linear function of the number of warriors of each
-type. Explain how to create a split in seven teams so as to maximise the
-expected number of winning rooms of the whole team.
-
 # Laboratorium 26.04.17
 
 * Jeszcze o problemie pomocniczym
