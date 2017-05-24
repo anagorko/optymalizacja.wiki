@@ -16,6 +16,8 @@ Wywołanie `glpsol --lp problem.lp -o rozwiazanie.txt`
 
 Wymaga uzyskania licencji (darmowej do celów edukacyjnych).
 
+3. Można użyć też klasy `MixedIntegerLinearProgram` z Sage'a, która wywołuje zewnętrzny solver (domyślnie GLPK).
+
 ## Format LP
 
 ```cplex
