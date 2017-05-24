@@ -24,7 +24,7 @@ End
 
 ## Sudoku
 
-Napisz problem liniowy, pozwalający na rozwiązanie następującej łamigłówki.
+Rozwiąż poniższą łamigłówkę zapisując odpowiedni problem liniowy.
 
 ```
 ... ... .2.
