@@ -3,6 +3,9 @@
 ## Solvery
 
 1. GLPK - [[https://www.gnu.org/software/glpk/]]
+
+Wywołanie `glpsol --lp problem.lp -o rozwiazanie.txt`
+
 2. Gurobi - [[http://www.gurobi.com/downloads/gurobi-optimizer]]
 
 ## Format LP
@@ -42,9 +45,48 @@ Rozwiąż poniższą łamigłówkę zapisując odpowiedni problem liniowy.
 
 ## Problem plecakowy
 
-Napisz rozwiązania problemów plecakowych ze strony [KNAPSACK_01](https://people.sc.fsu.edu/~jburkardt/datasets/knapsack_01/knapsack_01.html) i
-eksperymentalnie sprawdź czasy rozwiązania.
+Wygeneruj rozwiązania problemów plecakowych ze strony [KNAPSACK_01](https://people.sc.fsu.edu/~jburkardt/datasets/knapsack_01/knapsack_01.html) 
+(do generowania plików `lp` najlepiej zaprząc odpowiedni skrypt). 
+Odnotuj czasy rozwiązania.
 
+Przykładowe rozwiązanie pierwszego problemu (GLPK)
+```
+Problem:    
+Rows:       1
+Columns:    10 (10 integer, 10 binary)
+Non-zeros:  10
+Status:     INTEGER OPTIMAL
+Objective:  obj = 309 (MAXimum)
+
+   No.   Row name        Activity     Lower bound   Upper bound
+------ ------------    ------------- ------------- -------------
+     1 r.14                      165                         165 
+
+   No. Column name       Activity     Lower bound   Upper bound
+------ ------------    ------------- ------------- -------------
+     1 x1           *              1             0             1 
+     2 x2           *              1             0             1 
+     3 x3           *              1             0             1 
+     4 x4           *              1             0             1 
+     5 x5           *              0             0             1 
+     6 x6           *              1             0             1 
+     7 x7           *              0             0             1 
+     8 x8           *              0             0             1 
+     9 x9           *              0             0             1 
+    10 x10          *              0             0             1 
+
+Integer feasibility conditions:
+
+KKT.PE: max.abs.err = 0.00e+00 on row 0
+        max.rel.err = 0.00e+00 on row 0
+        High quality
+
+KKT.PB: max.abs.err = 0.00e+00 on row 0
+        max.rel.err = 0.00e+00 on row 0
+        High quality
+
+End of output
+```
 ## Fire Stations
 
 There are six cities in region R. The region must determine where to build fire stations. The region
