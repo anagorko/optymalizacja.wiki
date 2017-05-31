@@ -20,3 +20,4 @@
 * [Mateusz Przyborowski](https://github.com/mp360288/optymalizacja/)
 * [Maria Szymańska-Kowal](https://github.com/ms345477/optymalizacja)
 * [Dominik Fedor](https://github.com/fedordominik/optymalizacja)
+* [Małgorzata Łukomska](https://github.com/agorzatka/Optymalizacja)
