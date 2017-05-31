@@ -1,6 +1,6 @@
 # 31.05.2017
 
-1. Rozliczenie [zadań domowych](zadania domowe).
+1. Rozliczenie [[zadań domowych|zadania domowe]].
 1. Kilka słów o macierzach unimodularnych:
 
   * Definicja macierzy całkowicie unimodularnej.
