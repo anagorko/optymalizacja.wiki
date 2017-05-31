@@ -12,22 +12,22 @@
 
 # Rozwiązania
 
-1. [Jakub Lepczyński](https://github.com/jl359790/optymalizacjaI/)
 1. [Dawid Dąbkowski](https://github.com/DawidDabkowski/Optymalizacja-1)
-1. [Agnieszka Sękalska](https://github.com/Asta01/OptymalizacjaI)
-1. [Michalina Wilk](https://github.com/szarywilk/optymalizacja)
-1. [Maciej Tomaszewski](https://github.com/mtomaszewski95/optymalizacja/)
-1. [Mateusz Przyborowski](https://github.com/mp360288/optymalizacja/)
-1. [Maria Szymańska-Kowal](https://github.com/ms345477/optymalizacja)
-1. [Dominik Fedor](https://github.com/fedordominik/optymalizacja)
-1. [Małgorzata Łukomska](https://github.com/agorzatka/Optymalizacja)
-1. [Natalia Kwiecień](https://github.com/nk359779/Optymalizacja)
 1. [Jakub Dudziński](https://github.com/jd359238/Optymalizacja)
+1. [Dominik Fedor](https://github.com/fedordominik/optymalizacja)
+1. Michał Kozyra
+1. [Natalia Kwiecień](https://github.com/nk359779/Optymalizacja)
+1. [Jakub Lepczyński](https://github.com/jl359790/optymalizacjaI/)
+1. [Małgorzata Łukomska](https://github.com/agorzatka/Optymalizacja)
+1. [Mateusz Przyborowski](https://github.com/mp360288/optymalizacja/)
+1. [Agnieszka Sękalska](https://github.com/Asta01/OptymalizacjaI)
+1. [Maria Szymańska-Kowal](https://github.com/ms345477/optymalizacja)
+1. [Maciej Tomaszewski](https://github.com/mtomaszewski95/optymalizacja/)
+1. [Bartosz Trojgo](https://github.com/btrojgo/optymalizacja/)
+1. Marta Tucholska
+1. [Olga Waszczuk](https://github.com/olgawaszczuk/optymalizacja/)
+1. [Michalina Wilk](https://github.com/szarywilk/optymalizacja)
 1. [Jan Woźnica](https://github.com/jwoznica/optymalizacja)
 1. Anna Wójcik (brak rozwiązań)
-1. [Bartosz Trojgo](https://github.com/btrojgo/optymalizacja/)
-1. [Olga Waszczuk](https://github.com/olgawaszczuk/optymalizacja/)
-1. Marta Tucholska
 1. [Magdalena Żarek](https://github.com/innocentcurls/optimization)
-1. Michał Kozyra
 
