@@ -16,3 +16,4 @@
 * [Dawid Dąbkowski](https://github.com/DawidDabkowski/Optymalizacja-1)
 * [Agnieszka Sękalska](https://github.com/Asta01/OptymalizacjaI)
 * [Michalina Wilk](https://github.com/szarywilk/optymalizacja)
+* [Maciej Tomaszewski](https://github.com/mtomaszewski95/optymalizacja/)
