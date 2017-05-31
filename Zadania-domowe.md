@@ -29,4 +29,5 @@
 1. [Olga Waszczuk](https://github.com/olgawaszczuk/optymalizacja/)
 1. Marta Tucholska
 1. [Magdalena Żarek](https://github.com/innocentcurls/optimization)
+1. Michał Kozyra
 
