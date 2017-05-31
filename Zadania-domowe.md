@@ -24,3 +24,4 @@
 * [Natalia Kwiecień](https://github.com/nk359779/Optymalizacja)
 * [Jakub Dudziński](https://github.com/jd359238/Optymalizacja)
 * [Jan Woźnica](https://github.com/jwoznica/optymalizacja)
+* Anna Wójcik
