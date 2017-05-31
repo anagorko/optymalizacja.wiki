@@ -25,3 +25,8 @@
 * [Jakub Dudziński](https://github.com/jd359238/Optymalizacja)
 * [Jan Woźnica](https://github.com/jwoznica/optymalizacja)
 * Anna Wójcik (brak rozwiązań)
+* [Bartosz Trojgo](https://github.com/btrojgo/optymalizacja/)
+* [Olga Waszczuk](https://github.com/olgawaszczuk/optymalizacja/)
+* Marta Tucholska
+* [Magdalena Żarek](https://github.com/innocentcurls/optimization)
+
