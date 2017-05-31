@@ -14,3 +14,4 @@
 
 * [Jakub Lepczyński](https://github.com/jl359790/optymalizacjaI/)
 * [Dawid Dąbkowski](https://github.com/DawidDabkowski/Optymalizacja-1)
+* [Agnieszka Sękalska](https://github.com/Asta01/OptymalizacjaI)
