@@ -12,4 +12,4 @@
 
 # Rozwiązania
 
-*
+* [Jakub Lepczyński](https://github.com/jl359790/optymalizacjaI/)
