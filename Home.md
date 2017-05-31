@@ -1,3 +1,14 @@
+# 31.05.2017
+
+1. Rozliczenie [zadań domowych](zadania domowe).
+1. Kilka słów o macierzach unimodularnych:
+
+  * Definicja macierzy całkowicie unimodularnej.
+  * Jeżeli macierz A problemu liniowego o współczynnikach całkowitych w postaci równościowej jest całkowicie unimodularna, to rozwiązanie optymalne jest całkowitoliczbowe.
+  * Macierz incydencji grafu jest unimodularna jedynie jeśli graf jest dwudzielny.
+
+1. Uzupełnienie zadań sprzed tygodnia, [zadania dodatkowe](https://www.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab10)
+
 # Mixed Integer Problems 24.05.2017
 
 Dodatkowe terminy konsultacji (pokój 5460): 
