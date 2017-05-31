@@ -8,7 +8,7 @@
 
 1. Zadanie 3 z [ósmego laboratorium](https://www.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab8). Termin: wtorek, 23 maja, godzina 20:00. 
 
-1. Zadanie 3 z [dziesiątego laboratorium](https://www.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab10). Termin: środa, 31 maja, godzina 10:00.
+1. Zadanie 3 z [dziesiątego laboratorium](https://www.mimuw.edu.pl/~henrykm/doku.php?id=opt2017_lab10). Termin: środa, 1 czerwca, godzina 23:00.
 
 # Rozwiązania
 
