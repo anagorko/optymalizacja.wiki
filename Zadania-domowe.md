@@ -15,7 +15,7 @@
 1. [Dawid Dąbkowski](https://github.com/DawidDabkowski/Optymalizacja-1)
 1. [Jakub Dudziński](https://github.com/jd359238/Optymalizacja)
 1. [Dominik Fedor](https://github.com/fedordominik/optymalizacja)
-1. Michał Kozyra
+1. [Michał Kozyra](https://github.com/mich-koz/Optymalizacja_1)
 1. [Natalia Kwiecień](https://github.com/nk359779/Optymalizacja)
 1. [Jakub Lepczyński](https://github.com/jl359790/optymalizacjaI/)
 1. [Małgorzata Łukomska](https://github.com/agorzatka/Optymalizacja)
