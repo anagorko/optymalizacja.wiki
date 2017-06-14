@@ -1,3 +1,47 @@
+# 14.06.2017
+
+Głównym tematem dzisiejszych zajęć są projekty. Dla oczekujących zadania *transportowe*.
+
+1. The Versatech Corporation has decided to produce three new
+products. Five branch plants now have excess product capacity. The
+unit manufacturing cost of the first product would be $31, $29,
+$32, $28, and $29 in Plants 1, 2, 3, 4, and 5, respectively. The unit
+manufacturing cost of the second product would be $45, $41, $46,
+$42, and $43 in Plants 1, 2, 3, 4, and 5, respectively. The unit manufacturing
+cost of the third product would be $38, $35, and $40 in
+Plants 1, 2, and 3, respectively, whereas Plants 4 and 5 do not have
+the capability for producing this product. Sales forecasts indicate
+that 600, 1,000, and 800 units of products 1, 2, and 3, respectively,
+should be produced per day. Plants 1, 2, 3, 4, and 5 have the capacity
+to produce 400, 600, 400, 600, and 1,000 units daily, respectively,
+regardless of the product or combination of products involved.
+Assume that any plant having the capability and capacity
+to produce them can produce any combination of the products in
+any quantity.
+
+Management wishes to know how to allocate the new products
+to the plants to minimize total manufacturing cost. Obtain an optimal solution.
+
+2. Suppose that England, France, and Spain produce all the
+wheat, barley, and oats in the world. The world demand for wheat
+requires 125 million acres of land devoted to wheat production.
+Similarly, 60 million acres of land are required for barley and 75
+million acres of land for oats. The total amount of land available
+for these purposes in England, France, and Spain is 70 million
+acres, 110 million acres, and 80 million acres, respectively. The
+number of hours of labor needed in England, France, and Spain to
+produce an acre of wheat is 18, 13, and 16, respectively. The number
+of hours of labor needed in England, France, and Spain to produce
+an acre of barley is 15, 12, and 12, respectively. The number
+of hours of labor needed in England, France, and Spain to produce
+an acre of oats is 12, 10, and 16, respectively. The labor cost per
+hour in producing wheat is $9.00, $7.20, and $9.90 in England,
+France, and Spain, respectively. The labor cost per hour in producing barley is $8.10, $9.00, and $8.40 in England, France, and
+Spain, respectively. The labor cost per hour in producing oats is
+$6.90, $7.50, and $6.30 in England, France, and Spain, respectively.
+The problem is to allocate land use in each country so as to
+meet the world food requirement and minimize the total labor cost. Obtain an optimal solution.
+
 # 31.05.2017
 
 * Rozliczenie [[zadań domowych|zadania domowe]].
