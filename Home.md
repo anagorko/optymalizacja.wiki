@@ -18,7 +18,6 @@ regardless of the product or combination of products involved.
 Assume that any plant having the capability and capacity
 to produce them can produce any combination of the products in
 any quantity.
-
 Management wishes to know how to allocate the new products
 to the plants to minimize total manufacturing cost. Obtain an optimal solution.
 
